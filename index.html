@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>document</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/09e56966cf.js" crossorigin="anonymous"></script>
+  <script src="index.js" defer></script>
+</head>
+
+<body>
+  <header class="movies--search">
+    <div class="overlay">
+      <nav>
+        <div class="nav__wrapper">
+          <div class="nav__container">
+            <figure class="nav__logo">
+              <img class="nav__logo--img" src="assets/MoviesWebsiteWhite.png" alt="" />
+            </figure>
+            <h3 class="nav--name">MWeb</h3>
+          </div>
+          <div class="nav--contacts">
+            <ul class="nav__lists">
+              <li><a class="nav__list" href="#">Home</a></li>
+              <li><a class="nav__list" href="#search__info">Find your Movie</a></li>
+              <li><button class="nav__list nav__btn">CONTACT</button></li>
+            </ul>
+          </div>
+        </div>
+        <div class="header__wrapper">
+          <h4 class="header__subtitle">Browse our Movies</h4>
+          <div class="search__wrapper">
+            <input class="header--search" type="text" placeholder="Search by Name, year or Keyword"
+              onchange="searchMovies(event)">
+            <button class="search__btn"><i class="icon fa-solid fa-magnifying-glass"></i></button>
+          </div>
+        </div>
+      </nav>
+  </header>
+  <section>
+    <div class="container">
+      <div class="row">
+        <div class="results">
+          <div class="search-summary">
+            <span class="search__title">Search Results for : </span>
+            <span id="search__info"></span>
+          </div>
+          <div id="loading">
+            <i class="fa-solid fa-spinner movies__loading--spinner"></i>
+          </div>
+            <label for="sort--movie"></label>
+            <select name="sort--movie" id="sort--movie" onchange="sortMovie(event)">
+              <option value=""disabled selected hidden>Sort Movie By</option>
+              <option value="title-asc">Title (A-Z)</option>
+              <option value="title-desc">Title (Z-A)</option>
+              <option value="year-desc">Latest Movies</option>
+              <option value="year-asc">Oldest Movies</option>
+            </select>
+            </div>
+          </div>
+          <div class="movies__list">
+            <div class="movie">
+              <img class="movie__poster" src="" alt="">
+              <div class="movie--about">
+                <span class="movie--data movie__title"></span>
+                <div class="movie--data movie__year"></div>
+            </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+</body>
